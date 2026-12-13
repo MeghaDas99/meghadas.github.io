@@ -1,32 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CV | Megha Das</title>
+<meta name="description" content="Megha Das, doctoral researcher in astrophysics and Marie Skłodowska-Curie Fellow working on multimessenger transients, double white dwarf merger remnants and kilonova modelling.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-<nav>
-<a href="index.html">Home</a>
-<a href="about.html">About</a>
-<a href="research.html">Research</a>
-<a href="publications.html">Publications</a>
-<a href="cv.html">CV</a>
-<a href="contact.html">Contact</a>
-</nav>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">Megha Das</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="cv.html" class="active">CV</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
 </header>
 
-<section class="section light">
+<main>
+<section class="section">
   <h2>Curriculum Vitae</h2>
+  <p class="lead">A short overview. The full CV is available as a PDF.</p>
 
-  <a href="CV.pdf" class="btn-dark">Download CV</a>
+  <!--
+    WHEN YOUR CV IS READY:
+    1. Upload the file to the repository and name it exactly:  CV.pdf
+    2. In the line below, change  class="btn disabled"  to  class="btn solid"
+       and change the button text to  Download CV (PDF)
+  -->
+  <div class="buttons" style="justify-content:flex-start">
+    <a class="btn disabled" href="CV.pdf" target="_blank" rel="noopener">Full CV coming soon</a>
+  </div>
 
+  <!-- HOW TO EDIT: each entry is one <li> ... </li>. Copy one to add more; delete ones you don't need. -->
+  <h3>Education</h3>
+  <ul class="list timeline">
+    <li>
+      <span class="when">[Start year] – present</span>
+      <div class="title">PhD in [Physics / Astrophysics]</div>
+      <div class="meta">University of Ferrara &amp; University of Bologna (joint), FutureData4EU MSCA COFUND</div>
+    </li>
+    <li>
+      <span class="when">[Years]</span>
+      <div class="title">[Master's degree]</div>
+      <div class="meta">[University, country]</div>
+    </li>
+    <li>
+      <span class="when">[Years]</span>
+      <div class="title">[Bachelor's degree]</div>
+      <div class="meta">[University, country]</div>
+    </li>
+  </ul>
+
+  <h3>Research experience</h3>
+  <ul class="list timeline">
+    <li>
+      <span class="when">[Years]</span>
+      <div class="title">[Position or project title]</div>
+      <div class="meta">[Institute, supervisor, one line on what you did]</div>
+    </li>
+  </ul>
+
+  <h3>Awards &amp; fellowships</h3>
+  <ul class="list timeline">
+    <li>
+      <span class="when">[Year]</span>
+      <div class="title">Marie Skłodowska-Curie Doctoral Fellowship</div>
+      <div class="meta">FutureData4EU COFUND Programme</div>
+    </li>
+  </ul>
+
+  <h3>Talks &amp; conferences</h3>
+  <ul class="list timeline">
+    <li>
+      <span class="when">[Month Year]</span>
+      <div class="title">[Talk or poster title]</div>
+      <div class="meta">[Conference name, city]</div>
+    </li>
+  </ul>
+
+  <h3>Skills</h3>
+  <div class="chips">
+    <span class="chip">[Python]</span>
+    <span class="chip">[Skill 2]</span>
+    <span class="chip">[Skill 3]</span>
+  </div>
 </section>
+</main>
 
+<footer class="site-footer">
+  <div class="links">
+    <a href="mailto:megha.das@unife.it">Email</a>
+    <a href="https://www.linkedin.com/in/megha-das-/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://orcid.org/0009-0002-6229-7762" target="_blank" rel="noopener">ORCID</a>
+  </div>
+  © <span id="year"></span> Megha Das
+</footer>
+
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
