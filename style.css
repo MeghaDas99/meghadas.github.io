@@ -106,13 +106,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; }
   margin-top: 8px;
 }
 
-.hero .focus {
-  margin-top: 18px;
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: clamp(19px, 2.6vw, 24px);
-  color: var(--accent-2);
-}
 
 .hero .buttons { margin-top: 34px; }
 
