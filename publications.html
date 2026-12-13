@@ -57,6 +57,13 @@
   var list = document.getElementById("pubs");
   var fallback = '<li class="meta">Publications could not be loaded right now. ' +
     'Please see my <a href="https://orcid.org/0009-0002-6229-7762" target="_blank" rel="noopener">ORCID profile</a>.</li>';
+  function part(d, k) { return d && d[k] && d[k].value ? parseInt(d[k].value, 10) : 0; }
+  function sortKey(s) {
+    var d = s["publication-date"];
+    var created = s["created-date"] ? s["created-date"].value : 0;   // when it was added to ORCID
+    if (!part(d, "year")) return 1e17 + created;                     // undated (e.g. new preprint): top
+    return (part(d, "year") * 10000 + part(d, "month") * 100 + part(d, "day")) * 1e7 + created / 1e6;
+  }
   function esc(s) { var d = document.createElement("div"); d.textContent = s || ""; return d.innerHTML; }
   fetch("https://pub.orcid.org/v3.0/0009-0002-6229-7762/works", { headers: { Accept: "application/json" } })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -70,6 +77,7 @@
           title: s.title && s.title.title ? s.title.title.value : "Untitled",
           venue: s["journal-title"] ? s["journal-title"].value : "",
           year: s["publication-date"] && s["publication-date"].year ? s["publication-date"].year.value : "",
+          sortKey: sortKey(s),
           type: (s.type || "").replace(/-/g, " "),
           url: url
         };
@@ -78,7 +86,8 @@
         list.innerHTML = '<li class="meta">Publications will appear here soon.</li>';
         return;
       }
-      works.sort(function (a, b) { return (b.year || 0) - (a.year || 0); });
+      // Newest first: by publication year, month and day; works with no date count as newest.
+      works.sort(function (a, b) { return b.sortKey - a.sortKey; });
       list.innerHTML = works.map(function (w) {
         var t = w.url ? '<a class="title" href="' + esc(w.url) + '" target="_blank" rel="noopener">' + esc(w.title) + "</a>"
                       : '<span class="title">' + esc(w.title) + "</span>";
