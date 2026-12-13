@@ -1,6 +1,6 @@
 # Megha Das — personal website
 
-Live at **https://meghadas99.github.io** (once the repository is named `meghadas99.github.io`).
+Live at **https://meghadas99.github.io/meghadas.github.io/**
 
 Plain HTML + CSS, hosted on GitHub Pages. No build step: edit a file, commit, and the site updates in a minute or two.
 
