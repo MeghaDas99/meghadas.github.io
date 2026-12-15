@@ -43,19 +43,19 @@
             For a second paper, copy the whole <a class="btn"> line. No paper yet? Delete the <div class="buttons"> block.
       • New topic: copy a whole block from "TOPIC:" to </article> and give it a new, unique id.
   -->
-  <div class="cards">
+  <div class="cards two-col">
 
     <!-- ===================== TOPIC: Double white dwarf merger remnants ===================== -->
-    <article class="card topic" id="white-dwarf-mergers" tabindex="0" role="button" aria-haspopup="dialog">
-      <h3>Double white dwarf merger remnants</h3>
+    <article class="card topic" id="compact-binaries" tabindex="0" role="button" aria-haspopup="dialog">
+      <h3>Compact binaries: double white dwarf merger remnants</h3>
       <p>[One-line teaser shown on the card.]</p>
-      <p class="tags">[keywords, e.g. binary evolution · merger remnants]</p>
+      <p class="tags">[keywords, e.g. compact binaries · white dwarfs · merger remnants]</p>
       <span class="more">View details →</span>
 
       <!-- Everything inside "detail" appears in the pop-up when the card is clicked. -->
       <div class="detail" hidden>
         <figure>
-          <img src="images/research/placeholder.svg" alt="Figure for double white dwarf merger remnants">
+          <img src="images/research/placeholder.svg" alt="Figure for compact binaries: double white dwarf merger remnants">
           <figcaption>[Figure caption: what the figure shows. Credit: …]</figcaption>
         </figure>
         <p>[Short description: what you study about these remnants, the method, and the main result.]</p>
@@ -66,19 +66,19 @@
     </article>
 
     <!-- ===================== TOPIC: Kilonova modelling ===================== -->
-    <article class="card topic" id="kilonova-modelling" tabindex="0" role="button" aria-haspopup="dialog">
-      <h3>Kilonova modelling</h3>
+    <article class="card topic" id="cataclysmic-variables" tabindex="0" role="button" aria-haspopup="dialog">
+      <h3>Cataclysmic variables</h3>
       <p>[One-line teaser shown on the card.]</p>
-      <p class="tags">[keywords, e.g. kilonovae · light curves · multimessenger]</p>
+      <p class="tags">[keywords, e.g. cataclysmic variables · accreting white dwarfs]</p>
       <span class="more">View details →</span>
 
       <!-- Everything inside "detail" appears in the pop-up when the card is clicked. -->
       <div class="detail" hidden>
         <figure>
-          <img src="images/research/placeholder.svg" alt="Figure for kilonova modelling">
+          <img src="images/research/placeholder.svg" alt="Figure for cataclysmic variables">
           <figcaption>[Figure caption: what the figure shows. Credit: …]</figcaption>
         </figure>
-        <p>[Short description: the models you build and what they predict for observations.]</p>
+        <p>[Short description: the project, what you studied about these systems, and the main result.]</p>
         <div class="buttons">
           <a class="btn solid" href="#" target="_blank" rel="noopener">Read the paper</a>
         </div>
@@ -89,7 +89,7 @@
     <article class="card topic" id="methods" tabindex="0" role="button" aria-haspopup="dialog">
       <h3>Statistical &amp; numerical methods</h3>
       <p>[One-line teaser shown on the card.]</p>
-      <p class="tags">[keywords, e.g. Bayesian inference · simulations]</p>
+      <p class="tags">[keywords, e.g. FIESTA · POSSIS · Bayesian inference]</p>
       <span class="more">View details →</span>
 
       <!-- Everything inside "detail" appears in the pop-up when the card is clicked. -->
@@ -98,7 +98,7 @@
           <img src="images/research/placeholder.svg" alt="Figure for statistical and numerical methods">
           <figcaption>[Figure caption: what the figure shows. Credit: …]</figcaption>
         </figure>
-        <p>[Short description: the data-science, statistical or numerical tools you use or develop.]</p>
+        <p>[Short description: how you use FIESTA, POSSIS and other statistical / numerical tools, and what for.]</p>
         <div class="buttons">
           <a class="btn solid" href="#" target="_blank" rel="noopener">Read the paper</a>
         </div>
@@ -192,7 +192,7 @@
     topics[current].focus();
   });
 
-  // Opening research.html#kilonova-modelling goes straight to that topic.
+  // Opening research.html#compact-binaries goes straight to that topic.
   var start = topics.findIndex(function (t) { return "#" + t.id === location.hash; });
   if (start >= 0) show(start);
 })();
