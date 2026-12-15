@@ -29,41 +29,116 @@
 <main>
 <section class="section">
   <h2>Research</h2>
-  <p class="lead">Modelling transient phenomena for the era of the Vera C. Rubin Observatory.</p>
+  <p class="lead">Modelling transient phenomena for the era of the Vera C. Rubin Observatory. Click a topic to learn more.</p>
 
   <!--
-    HOW TO EDIT: each research topic is one <div class="card"> ... </div> block.
-    Change the title (h3), the description (p) and the keywords (tags).
-    To add a topic, copy a whole card block and paste it below the others.
+    HOW TO EDIT A TOPIC (each one is an <article class="card topic"> block below):
+      • Card (what visitors see first): the <h3> title, the short <p> teaser and the tags.
+      • Pop-up (opens on click), inside <div class="detail">:
+          - Figure: upload your image to the folder images/research/ (e.g. kilonova.png),
+            then change  src="images/research/placeholder.svg"  to  src="images/research/kilonova.png".
+            Update the alt text and the <figcaption>.
+          - Description: the <p> under the figure (2–4 sentences is ideal).
+          - Paper link: replace href="#" with the paper's link (DOI, arXiv or ADS).
+            For a second paper, copy the whole <a class="btn"> line. No paper yet? Delete the <div class="buttons"> block.
+      • New topic: copy a whole block from "TOPIC:" to </article> and give it a new, unique id.
   -->
   <div class="cards">
 
-    <div class="card">
+    <!-- ===================== TOPIC: Double white dwarf merger remnants ===================== -->
+    <article class="card topic" id="white-dwarf-mergers" tabindex="0" role="button" aria-haspopup="dialog">
       <h3>Double white dwarf merger remnants</h3>
-      <p>[Add a short description: what you study about these remnants, and why it matters.]</p>
+      <p>[One-line teaser shown on the card.]</p>
       <p class="tags">[keywords, e.g. binary evolution · merger remnants]</p>
-    </div>
+      <span class="more">View details →</span>
 
-    <div class="card">
+      <!-- Everything inside "detail" appears in the pop-up when the card is clicked. -->
+      <div class="detail" hidden>
+        <figure>
+          <img src="images/research/placeholder.svg" alt="Figure for double white dwarf merger remnants">
+          <figcaption>[Figure caption: what the figure shows. Credit: …]</figcaption>
+        </figure>
+        <p>[Short description: what you study about these remnants, the method, and the main result.]</p>
+        <div class="buttons">
+          <a class="btn solid" href="#" target="_blank" rel="noopener">Read the paper</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===================== TOPIC: Kilonova modelling ===================== -->
+    <article class="card topic" id="kilonova-modelling" tabindex="0" role="button" aria-haspopup="dialog">
       <h3>Kilonova modelling</h3>
-      <p>[Add a short description: the models you build and what they predict for observations.]</p>
+      <p>[One-line teaser shown on the card.]</p>
       <p class="tags">[keywords, e.g. kilonovae · light curves · multimessenger]</p>
-    </div>
+      <span class="more">View details →</span>
 
-    <div class="card">
+      <!-- Everything inside "detail" appears in the pop-up when the card is clicked. -->
+      <div class="detail" hidden>
+        <figure>
+          <img src="images/research/placeholder.svg" alt="Figure for kilonova modelling">
+          <figcaption>[Figure caption: what the figure shows. Credit: …]</figcaption>
+        </figure>
+        <p>[Short description: the models you build and what they predict for observations.]</p>
+        <div class="buttons">
+          <a class="btn solid" href="#" target="_blank" rel="noopener">Read the paper</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===================== TOPIC: Statistical &amp; numerical methods ===================== -->
+    <article class="card topic" id="methods" tabindex="0" role="button" aria-haspopup="dialog">
       <h3>Statistical &amp; numerical methods</h3>
-      <p>[Add a short description: the data-science, statistical or numerical tools you use or develop.]</p>
+      <p>[One-line teaser shown on the card.]</p>
       <p class="tags">[keywords, e.g. Bayesian inference · simulations]</p>
-    </div>
+      <span class="more">View details →</span>
 
-    <div class="card">
+      <!-- Everything inside "detail" appears in the pop-up when the card is clicked. -->
+      <div class="detail" hidden>
+        <figure>
+          <img src="images/research/placeholder.svg" alt="Figure for statistical and numerical methods">
+          <figcaption>[Figure caption: what the figure shows. Credit: …]</figcaption>
+        </figure>
+        <p>[Short description: the data-science, statistical or numerical tools you use or develop.]</p>
+        <div class="buttons">
+          <a class="btn solid" href="#" target="_blank" rel="noopener">Read the paper</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- ===================== TOPIC: Transients in the LSST era ===================== -->
+    <article class="card topic" id="lsst-transients" tabindex="0" role="button" aria-haspopup="dialog">
       <h3>Transients in the LSST era</h3>
-      <p>[Add a short description: how your work helps identify and interpret transients with Rubin/LSST.]</p>
+      <p>[One-line teaser shown on the card.]</p>
       <p class="tags">[keywords, e.g. Rubin Observatory · LSST · time-domain]</p>
-    </div>
+      <span class="more">View details →</span>
+
+      <!-- Everything inside "detail" appears in the pop-up when the card is clicked. -->
+      <div class="detail" hidden>
+        <figure>
+          <img src="images/research/placeholder.svg" alt="Figure for transients in the LSST era">
+          <figcaption>[Figure caption: what the figure shows. Credit: …]</figcaption>
+        </figure>
+        <p>[Short description: how your work helps identify and interpret transients with Rubin/LSST.]</p>
+        <div class="buttons">
+          <a class="btn solid" href="#" target="_blank" rel="noopener">Read the paper</a>
+        </div>
+      </div>
+    </article>
 
   </div>
 </section>
+
+<!-- Pop-up window (filled automatically from the topic you click; no need to edit) -->
+<dialog class="topic-dialog" id="topic-dialog" aria-labelledby="topic-dialog-title">
+  <button class="dialog-close" type="button" aria-label="Close">×</button>
+  <h3 id="topic-dialog-title"></h3>
+  <div class="dialog-body"></div>
+  <div class="dialog-nav">
+    <button type="button" class="nav-prev">← Previous</button>
+    <span class="dialog-count"></span>
+    <button type="button" class="nav-next">Next →</button>
+  </div>
+</dialog>
 </main>
 
 <footer class="site-footer">
@@ -76,5 +151,51 @@
 </footer>
 
 <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+<script>
+// Research pop-ups: clicking a topic card shows its hidden "detail" content in the dialog.
+(function () {
+  var topics = Array.prototype.slice.call(document.querySelectorAll(".topic"));
+  var dialog = document.getElementById("topic-dialog");
+  var title = document.getElementById("topic-dialog-title");
+  var body = dialog.querySelector(".dialog-body");
+  var count = dialog.querySelector(".dialog-count");
+  var current = 0;
+
+  function show(i) {
+    current = (i + topics.length) % topics.length;
+    var t = topics[current];
+    title.innerHTML = t.querySelector("h3").innerHTML;
+    body.innerHTML = t.querySelector(".detail").innerHTML;
+    count.textContent = (current + 1) + " / " + topics.length;
+    history.replaceState(null, "", "#" + t.id);
+    if (!dialog.open) dialog.showModal();
+    dialog.scrollTop = 0;
+  }
+
+  topics.forEach(function (t, i) {
+    t.addEventListener("click", function () { show(i); });
+    t.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(i); }
+    });
+  });
+
+  dialog.querySelector(".nav-prev").addEventListener("click", function () { show(current - 1); });
+  dialog.querySelector(".nav-next").addEventListener("click", function () { show(current + 1); });
+  dialog.querySelector(".dialog-close").addEventListener("click", function () { dialog.close(); });
+  dialog.addEventListener("click", function (e) { if (e.target === dialog) dialog.close(); });  // click outside
+  dialog.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") show(current + 1);
+    if (e.key === "ArrowLeft") show(current - 1);
+  });
+  dialog.addEventListener("close", function () {
+    history.replaceState(null, "", location.pathname);
+    topics[current].focus();
+  });
+
+  // Opening research.html#kilonova-modelling goes straight to that topic.
+  var start = topics.findIndex(function (t) { return "#" + t.id === location.hash; });
+  if (start >= 0) show(start);
+})();
+</script>
 </body>
 </html>
