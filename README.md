@@ -16,8 +16,5 @@ Plain HTML + CSS, hosted on GitHub Pages. No build step: edit a file, commit, an
 | Contact details | `contact.html` |
 | Colours, fonts, layout | `style.css` (colours are at the top, under `:root`) |
 
-## Adding your CV PDF
-1. Upload the file to the repository root, named exactly `CV.pdf`.
-2. In `cv.html`, change `class="btn disabled"` to `class="btn solid"` and set the button text to `Download CV (PDF)`.
 
 Hero image: ESO (CC BY 4.0).
