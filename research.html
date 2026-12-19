@@ -105,12 +105,19 @@
       <!-- Everything inside "detail" appears in the pop-up when the card is clicked. -->
       <div class="detail" hidden>
         <figure>
-          <img src="images/research/placeholder.svg" alt="Figure for statistical and numerical methods">
-          <figcaption>[Figure caption: what the figure shows. Credit: …]</figcaption>
+          <img src="images/research/bayesian-inference-sketch.svg" alt="Sketch of Bayesian inference: physical parameters such as ejecta mass, velocity and viewing angle are fed to a radiative-transfer model (POSSIS) or its fast machine-learning surrogate (fiesta) to predict a light curve, which is compared with data to give the likelihood. Prior times likelihood gives the posterior, the best values with uncertainties. A sampler repeats this many times.">
+          <figcaption>How Bayesian inference turns an observed light curve into physical properties: guess the parameters, predict the light curve, compare with the data, and update what we believe.</figcaption>
         </figure>
-        <p>[Short description: how you use FIESTA, POSSIS and other statistical / numerical tools, and what for.]</p>
-        <div class="buttons">
-          <a class="btn solid" href="#" target="_blank" rel="noopener">Read the paper</a>
+        <p>Every transient we observe is a puzzle: how much material was thrown out, how fast is it moving, and from which angle are we looking? Bayesian inference answers this by trying many combinations of physical parameters, predicting the light curve for each one, and weighing how well it matches the data. Our starting expectations (the <em>prior</em>) are updated into the <em>posterior</em>: the most likely values, together with honest uncertainties.</p>
+        <p>Full radiative-transfer simulations with POSSIS are far too slow to run thousands of times, so I build machine-learning surrogates with <strong>fiesta</strong> that reproduce them in a fraction of the time, and that plug into the <strong>NMMA</strong> framework for multimessenger analyses. This turns fitting a physical model to a light curve from an impossible task into a matter of minutes.</p>
+        <div class="related">
+          <h4>Related papers</h4>
+          <ul>
+            <li><a href="https://doi.org/10.1051/0004-6361/202556626" target="_blank" rel="noopener">Efficient Bayesian analysis of kilonovae and gamma ray burst afterglows with fiesta</a><span class="meta">Koehn et al. (2025), A&amp;A 704, A55</span></li>
+            <li><a href="https://doi.org/10.1038/s41467-023-43932-6" target="_blank" rel="noopener">An updated nuclear-physics and multi-messenger astrophysics framework for binary neutron star mergers (NMMA)</a><span class="meta">Pang et al. (2023), Nature Communications 14, 8352</span></li>
+            <li><a href="https://doi.org/10.1126/science.abb4317" target="_blank" rel="noopener">Multimessenger constraints on the neutron-star equation of state and the Hubble constant</a><span class="meta">Dietrich et al. (2020), Science 370, 1450</span></li>
+            <li><a href="https://doi.org/10.1017/pasa.2019.2" target="_blank" rel="noopener">An introduction to Bayesian inference in gravitational-wave astronomy</a><span class="meta">Thrane &amp; Talbot (2019), PASA 36, e010</span></li>
+          </ul>
         </div>
       </div>
     </article>
