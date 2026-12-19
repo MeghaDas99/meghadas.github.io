@@ -297,6 +297,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; }
 }
 .dialog-body figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
 .dialog-body p { color: var(--text); }
+.dialog-body p + p { margin-top: 14px; }
 .dialog-body .buttons { justify-content: flex-start; margin-top: 22px; }
 
 .dialog-nav {
