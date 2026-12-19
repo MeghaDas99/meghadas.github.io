@@ -108,8 +108,6 @@
           <img src="images/research/bayesian-inference-sketch.svg" alt="Sketch of Bayesian inference: physical parameters such as ejecta mass, velocity and viewing angle are fed to a radiative-transfer model (POSSIS) or its fast machine-learning surrogate (fiesta) to predict a light curve, which is compared with data to give the likelihood. Prior times likelihood gives the posterior, the best values with uncertainties. A sampler repeats this many times.">
           <figcaption>How Bayesian inference turns an observed light curve into physical properties: guess the parameters, predict the light curve, compare with the data, and update what we believe.</figcaption>
         </figure>
-        <p>Every transient we observe is a puzzle: how much material was thrown out, how fast is it moving, and from which angle are we looking? Bayesian inference answers this by trying many combinations of physical parameters, predicting the light curve for each one, and weighing how well it matches the data. Our starting expectations (the <em>prior</em>) are updated into the <em>posterior</em>: the most likely values, together with honest uncertainties.</p>
-        <p>Full radiative-transfer simulations with POSSIS are far too slow to run thousands of times, so I build machine-learning surrogates with <strong>fiesta</strong> that reproduce them in a fraction of the time, and that plug into the <strong>NMMA</strong> framework for multimessenger analyses. This turns fitting a physical model to a light curve from an impossible task into a matter of minutes.</p>
         <div class="related">
           <h4>Related papers</h4>
           <ul>
