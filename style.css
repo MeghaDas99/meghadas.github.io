@@ -328,3 +328,12 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; }
   margin-bottom: 22px;
 }
 .about strong { color: var(--text); font-weight: 600; }
+
+/* Related papers list inside research pop-ups */
+.related { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--line); }
+.related h4 { font-family: var(--sans); font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-2); margin-bottom: 10px; }
+.related ul { list-style: none; }
+.related li { padding: 8px 0; }
+.related li a { color: var(--text); font-size: 15px; line-height: 1.45; }
+.related li a:hover { color: var(--accent); }
+.related .meta { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
