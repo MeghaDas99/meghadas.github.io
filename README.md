@@ -2,8 +2,6 @@
 
 Live at **https://meghadas99.github.io/meghadas.github.io/**
 
-Plain HTML + CSS, hosted on GitHub Pages. No build step: edit a file, commit, and the site updates in a minute or two.
-
 ## Where to edit what
 
 | What | File |
@@ -11,7 +9,7 @@ Plain HTML + CSS, hosted on GitHub Pages. No build step: edit a file, commit, an
 | Home page title / tagline | `index.html` |
 | Bio, photo, interest tags | `about.html` (photo: `images/megha.jpg`) |
 | Research topics | `research.html` — one `<div class="card">` per topic |
-| Publications | loaded automatically from ORCID; just keep ORCID up to date |
+| Publications | loaded automatically from ORCID|
 | CV summary + PDF | `cv.html` (instructions are in a comment at the top) |
 | Contact details | `contact.html` |
 | Colours, fonts, layout | `style.css` (colours are at the top, under `:root`) |
